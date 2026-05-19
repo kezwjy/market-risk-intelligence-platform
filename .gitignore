@@ -31,16 +31,16 @@ MANIFEST
 venv/
 .venv/
 env/
-.env/
 ENV/
 env.bak/
 venv.bak/
 .python-version
 
-# pytest
+# pytest / test output
 .pytest_cache/
 .cache/
 htmlcov/
+coverage/
 .coverage
 .coverage.*
 coverage.xml
@@ -48,14 +48,12 @@ coverage.xml
 *.py,cover
 nosetests.xml
 test-results/
+junit.xml
 
 # mypy
 .mypy_cache/
 .dmypy.json
 dmypy.json
-
-# pyright
-pyrightconfig.json
 
 # Ruff / linting
 .ruff_cache/
@@ -120,6 +118,13 @@ storybook-static/
 .env.production
 .env.production.local
 .env.staging
+.env.*.local
+
+# Explicitly keep example/template env files
+!.env.example
+!.env.sample
+!.env.template
+
 *.pem
 *.key
 *.cert
@@ -140,7 +145,6 @@ credentials/
 *.iml
 *.iws
 *.ipr
-out/
 
 # Vim / Neovim
 *.swp
@@ -149,7 +153,6 @@ out/
 .netrwhist
 
 # Emacs
-*~
 \#*\#
 .\#*
 

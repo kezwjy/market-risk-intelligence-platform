@@ -4,10 +4,10 @@
 Set up the base project structure, Git repository, and root-level configuration files.
 
 - [x] 1.1 Create `backend/` and `frontend/` directories with placeholder `.gitkeep` files
-- [ ] 1.2 Initialize a Git repository at the workspace root
-- [ ] 1.3 Create a professional `README.md` with project overview, tech stack, and setup instructions
-- [ ] 1.4 Create a comprehensive `.gitignore` covering Python, Node.js, environment files, and IDE files
-- [ ] 1.5 Create `.env.example` documenting all required environment variables
+- [x] 1.2 Initialize a Git repository at the workspace root
+- [x] 1.3 Create a professional `README.md` with project overview, tech stack, and setup instructions
+- [x] 1.4 Create a comprehensive `.gitignore` covering Python, Node.js, environment files, and IDE files
+- [x] 1.5 Create `.env.example` documenting all required environment variables
 
 **Deliverable:** Clean project structure with git initialized.
 
@@ -18,11 +18,11 @@ Set up the FastAPI backend with modular folder structure, routing, and CORS.
 
 **Depends on:** Task 1
 
-- [ ] 2.1 Create `backend/app/main.py` with FastAPI app instance and CORS middleware
-- [ ] 2.2 Create folder structure: `routers/`, `services/`, `analytics/`, `models/`, `utils/`, `tests/`
-- [ ] 2.3 Add `__init__.py` files to all packages
-- [ ] 2.4 Create `backend/requirements.txt` with all Python dependencies (fastapi, uvicorn, pandas, numpy, scipy, yfinance, sqlalchemy, pydantic)
-- [ ] 2.5 Create a health-check endpoint `GET /health` returning `{ "status": "ok" }`
+- [x] 2.1 Create `backend/app/main.py` with FastAPI app instance and CORS middleware
+- [x] 2.2 Create folder structure: `routers/`, `services/`, `analytics/`, `models/`, `utils/`, `tests/`
+- [x] 2.3 Add `__init__.py` files to all packages
+- [x] 2.4 Create `backend/requirements.txt` with all Python dependencies (fastapi, uvicorn, pandas, numpy, scipy, yfinance, sqlalchemy, pydantic)
+- [x] 2.5 Create a health-check endpoint `GET /health` returning `{ "status": "ok" }`
 
 **Deliverable:** Running FastAPI server at `http://localhost:8000`.
 
@@ -33,11 +33,11 @@ Set up the React + TypeScript frontend with TailwindCSS and routing.
 
 **Depends on:** Task 1
 
-- [ ] 3.1 Scaffold a Vite + React + TypeScript project inside `frontend/`
-- [ ] 3.2 Install and configure TailwindCSS
-- [ ] 3.3 Install React Router and set up basic routing
-- [ ] 3.4 Create a dark-mode dashboard shell layout with sidebar and main content area
-- [ ] 3.5 Create an `api/` folder with an Axios or fetch-based API client pointing to the backend
+- [x] 3.1 Scaffold a Vite + React + TypeScript project inside `frontend/`
+- [x] 3.2 Install and configure TailwindCSS
+- [x] 3.3 Install React Router and set up basic routing
+- [x] 3.4 Create a dark-mode dashboard shell layout with sidebar and main content area
+- [x] 3.5 Create an `api/` folder with an Axios or fetch-based API client pointing to the backend
 
 **Deliverable:** Running frontend app at `http://localhost:5173`.
 
@@ -48,11 +48,11 @@ Build the market data service that fetches historical prices via yfinance with a
 
 **Depends on:** Task 2
 
-- [ ] 4.1 Create `backend/app/services/market_data.py` with a `fetch_prices(tickers, start, end)` function using yfinance
-- [ ] 4.2 Add support for adjustable date ranges and multiple tickers in a single call
-- [ ] 4.3 Implement graceful error handling for invalid or delisted tickers
-- [ ] 4.4 Add CSV fallback loader that reads from `data/fallback/` when yfinance is unavailable
-- [ ] 4.5 Create `GET /api/v1/market-data/prices` endpoint accepting `tickers`, `start_date`, `end_date` query params
+- [x] 4.1 Create `backend/app/services/market_data.py` with a `fetch_prices(tickers, start, end)` function using yfinance
+- [x] 4.2 Add support for adjustable date ranges and multiple tickers in a single call
+- [x] 4.3 Implement graceful error handling for invalid or delisted tickers
+- [x] 4.4 Add CSV fallback loader that reads from `data/fallback/` when yfinance is unavailable
+- [x] 4.5 Create `GET /api/v1/market-data/prices` endpoint accepting `tickers`, `start_date`, `end_date` query params
 
 **Deliverable:** API endpoint returning historical OHLCV price data as JSON.
 
@@ -63,7 +63,7 @@ Build the returns processing module used by all downstream analytics.
 
 **Depends on:** Task 4
 
-- [ ] 5.1 Create `backend/app/analytics/returns.py` with `calculate_daily_returns(prices_df)` function
+- [x] 5.1 Create `backend/app/analytics/returns.py` with `calculate_daily_returns(prices_df)` function
 - [ ] 5.2 Implement forward-fill and drop-NA strategies for missing value handling
 - [ ] 5.3 Implement date-alignment normalization across multiple assets (inner join on dates)
 - [ ] 5.4 Add utility to compute log returns as an alternative to simple returns

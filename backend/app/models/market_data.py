@@ -54,6 +54,19 @@ class PriceDataResponse(BaseModel):
     end_date: str
     tickers_requested: List[str]
     tickers_returned: List[str]
+    tickers_failed: List[str] = Field(
+        default_factory=list,
+        description="Tickers for which no data could be retrieved from any source.",
+    )
+    ticker_errors: Dict[str, str] = Field(
+        default_factory=dict,
+        description=(
+            "Per-ticker error messages for failed tickers. "
+            "Keys are ticker symbols; values describe why data could not be fetched "
+            "(e.g. 'invalid or delisted symbol', 'no data in requested date range', "
+            "'yfinance error: <message>')."
+        ),
+    )
 
 
 class ReturnDataResponse(BaseModel):
